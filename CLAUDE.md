@@ -14,6 +14,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 - `ph-fonts-api` (`com.helger.font.api`): `IFontResource`, `FontResource`, the `EFontType`/`EFontStyle`/`EFontWeight`
   enums and `FontResourceManager`, which collects all fonts via the `IFontResourceProviderSPI` ServiceLoader.
+  It also contains `CFontsVersion` (`BUILD_VERSION`, `BUILD_TIMESTAMP`), read via ph-commons `BuildVersionInfo` from the Maven-filtered
+  `src/main/resources/ph-fonts-version.properties`; the module POM filters `*.properties` resources only.
 - `ph-fonts-test`: internal test helper; `FontTester` checks that PDFBox can parse each font (an upstream font once
   broke PDFBox, so this test matters).
 - `ph-fonts-bom`: Bill of Materials for all artifacts. It uses `com.helger:parent-pom` directly, not the project root.

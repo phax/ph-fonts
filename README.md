@@ -54,6 +54,10 @@ Should be quite self explanatory.
 
 # News and noteworthy
 
+v6.1.2 - work in progress
+* Requires at least ph-commons 12.9.2
+* Added the new class `CFontsVersion` in `ph-fonts-api` with the constants `BUILD_VERSION` and `BUILD_TIMESTAMP`, read from the build-time generated `ph-fonts-version.properties`
+
 v6.1.1 - 2026-11-13
 * Removed OSGI bundling
 * The test sources are no longer published to Maven Central.
